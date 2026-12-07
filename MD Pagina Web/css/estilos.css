@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mukta+Mahee:wght@200;300;400;500;600;700;800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-size: 0px;
+}
+
+#Titulo{
+    width: 100%;
+    height: 65px;
+    background-color: rgb(0, 0, 0);
+}
+
+#Textoheader{
+    color: rgb(190, 135, 68);
+    font-family: Tangerine;
+    font-size: 50px;
+    text-align: center;
+}
+
+#Servicios{
+    height: 350px;
+    width: 100%;
+    background-color: rgb(59, 58, 58);
+    margin-top: 5px ;
+}
+
+#Corte{
+    height: 80px;
+    width: 280px;
+}
+
+#Header-Productos{
+    width: 100%;
+    height: 50px;
+    background-color: #000000;
+}
+
+#Texto-Productos{
+    color: aliceblue;
+    font-size: 30px;
+    text-align: center;
+}
+
+#Productos{
+  background-color: rgb(59, 58, 58);
+  width: 100%;
+  height: 380px;
+}
+
+
+#CremaBarba{
+ width: 100px;
+ height: 370px;
+ border: 5px solid #000000;
+ border-radius: 10px;
+}
+
+#Texto-Crema{
+    color: #000000;
+    background-color: rgb(195, 73, 73);
+    border-radius: 10px;
+}
+
+#CremaAlmendras{
+    width: 100px;
+    height: 370px;
+    border: 5px solid #000000;
+    border-radius: 10px;
+}
+
+#Texto-Almendras{
+    color: #000000;
+    background-color: rgb(195, 73, 73);
+    border-radius: 10px;
+}
+
+#ShampooMielAbeja{
+    width: 100px;
+    height: 370px;
+    border: 5px solid #000000;
+    border-radius: 10px;
+}
+
+#Texto-Abeja{
+    color: #000000;
+    background-color: rgb(195, 73, 73);
+    border-radius: 10px;
+}
+
+#Collar{
+   width: 100px;
+    height: 370px;
+    border: 5px solid #000000;
+    border-radius: 10px; 
+}
+
+#Titulo-Collar{
+    color: #000000;
+}
+
+#Texto-Collar{
+    color: #000000;
+    background-color: rgb(195, 73, 73);
+    border-radius: 10px;
+}
+
+#CremaZanahoria{
+   width: 190px;
+    height: 190px;
+    margin-left: 19px;
+    border: 5px solid #000000;
+    border-radius: 10px;
+    margin-top: 2px; 
+}
+
+#Informacion{
+    width: 100%;
+    height: 600px;
+    background-color: rgba(159, 158, 154, 0.942);
+}
+
+#HeaderInformacion{
+     width: 100%;
+    height: 60px;
+    background-color: rgb(190, 135, 68);;
+}
+
+#TituloInformacion{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    text-align: center;
+}
+
+#Mapa{
+    width: 100%;
+    height: 280px;
+}
+
+#NumeroTelefonico{
+  margin-left: 100px;
+  margin-top: 70px;
+  background-color: rgb(42, 165, 44);
+  height: 50px;
+  width: 250px;
+  border: solid 3px green;
+  border-radius: 7px;
+  display: inline-block;
+}
+
+#Telefono{
+    text-align: center;
+    font-family: Mukta Mahee;
+    font-size: 25px;
+    color: white;
+    display: inline-block;
+    margin-left: 15px;
+}
+
+#Whatsapp-Logo{
+  width: 41px;
+  height: 41px;
+  display: inline-block;
+}
+
+#CorreoElectronico{
+   height: 52px;
+   width: 370px;
+   background-color: white;
+   border: red solid 3px;
+   border-radius: 7px;
+   display: inline-block;
+   margin-left: 15px;
+}
+
+#Gmail_logo{
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+}
+
+#Correo{
+    text-align: center;
+    font-family: Mukta Mahee;
+    font-size: 20px;
+    color: #000000;
+    margin-left: 8px;
+}
+
